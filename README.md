@@ -10,22 +10,24 @@ O objetivo é construir uma base sólida de conhecimentos, relacionando os funda
 
 ## 📑 Sumário
 
-- [🎯 Objetivos](#-objetivos)
-- [📚 Conteúdos de estudo](#-conteúdos-de-estudo)
-  - [1. Fundamentos de Redes](#1-fundamentos-de-redes)
-  - [2. Infraestrutura de Redes](#2-infraestrutura-de-redes)
-  - [3. Segurança da Informação](#3-segurança-da-informação)
-  - [4. VPN](#4-vpn-virtual-private-network)
-  - [5. Tecnologias complementares](#5-tecnologias-complementares)
-- [🧪 Práticas e laboratórios](#-práticas-e-laboratórios)
-- [🛠️ Tecnologias e ferramentas](#️-tecnologias-e-ferramentas)
-- [🎓 Plataformas de estudo](#-plataformas-de-estudo)
-- [🛠️ Projetos](#️-projetos)
-- [📖 Metodologia de estudo](#-metodologia-de-estudo)
-- [📝 Padrões de documentação](#-padrões-de-documentação)
-- [🌳 Estrutura do repositório](#-estrutura-do-repositório)
-- [🔐 Boas práticas](#-boas-práticas)
-- [📚 Referências](#-referências)
+- [🌐 Estudos em Redes de Computadores](#-estudos-em-redes-de-computadores)
+  - [📑 Sumário](#-sumário)
+  - [🎯 Objetivos](#-objetivos)
+  - [📚 Conteúdos de estudo](#-conteúdos-de-estudo)
+    - [1. Fundamentos de Redes](#1-fundamentos-de-redes)
+    - [2. Infraestrutura de Redes](#2-infraestrutura-de-redes)
+    - [3. Segurança da Informação](#3-segurança-da-informação)
+    - [4. VPN (Virtual Private Network)](#4-vpn-virtual-private-network)
+    - [5. Tecnologias complementares](#5-tecnologias-complementares)
+  - [🧪 Práticas e laboratórios](#-práticas-e-laboratórios)
+  - [🛠️ Tecnologias e ferramentas](#️-tecnologias-e-ferramentas)
+  - [🎓 Plataformas de estudo](#-plataformas-de-estudo)
+  - [🛠️ Projetos](#️-projetos)
+  - [📖 Metodologia de estudo](#-metodologia-de-estudo)
+  - [📝 Padrões de documentação](#-padrões-de-documentação)
+  - [🌳 Estrutura do repositório](#-estrutura-do-repositório)
+  - [🔐 Boas práticas](#-boas-práticas)
+  - [📚 Referências](#-referências)
 
 ## 🎯 Objetivos
 
@@ -153,12 +155,11 @@ estudos-redes-computadores/
 ├── README.md
 │
 ├── 01-fundamentos-de-redes/
-├── 02-infraestrutura-de-redes/
-├── 03-seguranca-da-informacao/
-├── 04-vpn/
-├── 05-praticas-e-laboratorios/
-├── 06-projetos/
-└── 07-referencias/
+├── 02-seguranca-de-redes/
+├── 03-vpn/
+├── 04-praticas-e-laboratorios/
+├── 05-projetos/
+└── 06-computacao-em-nuvem
 ```
 
 *Observação: a estrutura poderá ser expandida conforme os estudos avançarem. Inicialmente, os registros e planejamentos permanecerão neste README.*
